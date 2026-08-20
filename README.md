@@ -1,4 +1,4 @@
-# Hi, I'm Likhitha Pericharla 👋
+# Hi, I'm Likhitha 👋
 
 - 🔭 4+ years of backend engineering experience, currently deepening expertise in distributed systems and AI-integrated applications
 - 🎯 Targeting SDE2 roles at product companies (backend / distributed systems focus)
@@ -22,5 +22,10 @@
 
 ### [Real-Time Notification System](https://github.com/Likhithap27/realtime-notification-system)
 Distributed real-time notification delivery using Kafka event streaming, Redis pub/sub, and WebSockets. · `Spring Boot` `Kafka` `Redis` `WebSockets` `MySQL`
+
+
+### GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Likhithap27&show_icons=true&theme=default&hide_border=true)
 
 
