@@ -1,4 +1,4 @@
-# Hi, I'm [Likhitha Pericharla] 👋
+# Hi, I'm Likhitha Pericharla 👋
 
 - 🔭 4+ years of backend engineering experience, currently deepening expertise in distributed systems and AI-integrated applications
 - 🎯 Targeting SDE2 roles at product companies (backend / distributed systems focus)
