@@ -2,7 +2,7 @@
 
 # Hi, I'm Likhitha 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Backend+Software+Engineer+%7C+Java+%C2%B7+Spring+Boot;Building+distributed+systems;Targeting+SDE2+roles+at+product+companies&font=Fira+Code&center=true&width=500&height=40&color=58A6FF&vCenter=true&size=20)](https://github.com/Likhithap27)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Backend+Software+Engineer+%7C+Java%2C+Spring+Boot;Building+distributed+systems;Targeting+SDE2+roles+at+product+companies&font=Fira+Code&center=true&width=600&height=40&color=58A6FF&vCenter=true&size=18)](https://github.com/Likhithap27)
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/[your-linkedin])
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:[your-email])
